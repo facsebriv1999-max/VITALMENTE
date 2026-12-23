@@ -1,8 +1,9 @@
+// Pega aquí TU configuración de Firebase (Paso 2 de la guía). Reemplaza todo este contenido.
 export const cfg = {
-  apiKey: "AIzaSyAPpec9D4_F40KKGQSZIIfhMydVuUZ_dHA",
-  authDomain: "vitalmente-30714.firebaseapp.com",
-  projectId: "vitalmente-30714",
-  storageBucket: "vitalmente-30714.firebasestorage.app",
-  messagingSenderId: "174832149609",
-  appId: "1:174832149609:web:ea7b3e7df2650948b1eef8"
+  apiKey: "PEGA_AQUI",
+  authDomain: "PEGA_AQUI",
+  projectId: "PEGA_AQUI",
+  storageBucket: "PEGA_AQUI",
+  messagingSenderId: "PEGA_AQUI",
+  appId: "PEGA_AQUI"
 };
