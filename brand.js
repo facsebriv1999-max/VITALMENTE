@@ -9,7 +9,7 @@ window.BRAND={
   tagline:'Bienestar y entrenamiento',
   trainer:'Facundo Rivera', first:'Facundo', gym:'', gymLine:'',
   accent:'#1b9366',                      // Verde Vital
-  domain:'migym.app',                    // INVENTA UNA PALABRA en minúsculas, sin espacios. Debe ser igual en firestore.rules
+  domain:'vitalmente.app',               // INVENTA UNA PALABRA en minúsculas, sin espacios. Debe ser igual en firestore.rules
   first_hour:5, last_hour:20,            // primera y última hora de entrenamiento (24 h)
   entrena:null,                          // tu hora habitual de entrenamiento propio (ej. 18 = 6 pm); null = no mostrar
   // horario del gimnasio: 0=Dom,1=Lun,...,6=Sáb → [abre, cierra] en formato 24 h
